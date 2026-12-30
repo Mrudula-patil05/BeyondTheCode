@@ -31,7 +31,7 @@ class Solution:
         j = i + 1
 
         # Step 2: Traverse the array using j
-        while j < len(nums):
+        while  j< len(nums):
 
             # Step 3: Check whether the current element is unique
             if nums[j] != nums[i]:
